@@ -2,7 +2,7 @@
   "source": "Google Scholar",
   "profile_url": "https://scholar.google.com/citations?user=r0OoVlQAAAAJ&hl=en&oi=ao",
   "scholar_id": "r0OoVlQAAAAJ",
-  "last_sync": "2026-12-03T00:37:26.085Z",
+  "last_sync": "2026-12-04T03:17:19.454Z",
   "profile": {
     "name": "Abderrahim AIT WAKRIME",
     "affiliation": "Computer Science Department, Faculty of Sciences, Mohammed V University in Rabat, Morocco",
@@ -35,10 +35,10 @@
       }
     ],
     "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=r0OoVlQAAAAJ&citpid=2",
-    "citations": 335,
+    "citations": 336,
     "hIndex": 11,
     "i10Index": 12,
-    "citationsSince": 335
+    "citationsSince": 336
   },
   "citations_per_year": [
     {
@@ -109,7 +109,7 @@
       "authors": "O Benoudifa, A Ait Wakrime, R Benaini",
       "publication": "Journal of King Saud University Computer and Information Sciences 35 (10 …, 2023",
       "year": 2023,
-      "citations": 25,
+      "citations": 26,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:HDshCWvjkbEC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4266449225999936340"
     },
@@ -136,7 +136,7 @@
     {
       "citation_id": "r0OoVlQAAAAJ:IWHjjKOFINEC",
       "title": "A deep reinforcement learning framework with formal verification",
-      "authors": "Z Boudi, AA Wakrime, M Toub, M Haloua",
+      "authors": "Z Boudi, A Ait Wakrime, M Toub, M Haloua",
       "publication": "Formal Aspects of Computing 35 (1), 1-17, 2023",
       "year": 2023,
       "citations": 20,
@@ -336,7 +336,7 @@
     {
       "citation_id": "r0OoVlQAAAAJ:TQgYirikUcIC",
       "title": "Linking context to data warehouse design",
-      "authors": "A Bouchra, K Larbi, A Wakrime, S Abderrahim",
+      "authors": "B Aadil, L Kzaz, A Ait Wakrime, A Sekkaki",
       "publication": "International Journal of Advanced Computer Science and Applications 10 (1 …, 2019",
       "year": 2019,
       "citations": 5,
@@ -346,7 +346,7 @@
     {
       "citation_id": "r0OoVlQAAAAJ:bEWYMUwI8FkC",
       "title": "Advances in the security of SDNs: Exploration of recent ML-based approaches",
-      "authors": "I Mellal, AA Wakrime, K Boukir",
+      "authors": "I Mellal, A Ait Wakrime, K Boukir",
       "publication": "International Conference on Smart Applications and Data Analysis, 215-228, 2024",
       "year": 2024,
       "citations": 4,
@@ -576,7 +576,7 @@
     {
       "citation_id": "r0OoVlQAAAAJ:RHpTSmoSYBkC",
       "title": "Model-driven and component-based framework for scientific applications",
-      "authors": "AA Wakrime, Y Ouhammou, M Bouichou",
+      "authors": "A Ait Wakrime, Y Ouhammou, M Bouichou",
       "publication": "International Journal of Modeling, Simulation, and Scientific Computing 15 …, 2024",
       "year": 2024,
       "citations": 0,
@@ -584,19 +584,9 @@
       "cited_by_url": null
     },
     {
-      "citation_id": "r0OoVlQAAAAJ:TFP_iSt0sucC",
-      "title": "Risks and Security of Internet and Systems",
-      "authors": "A Ait Wakrime, Abderrahim/Navarro-Arribas Ait Wakrime (Guillerm), ...",
-      "publication": "",
-      "year": 2024,
-      "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:TFP_iSt0sucC",
-      "cited_by_url": null
-    },
-    {
       "citation_id": "r0OoVlQAAAAJ:_Qo2XoVZTnwC",
       "title": "Risks and Security of Internet and Systems",
-      "authors": "AA Wakrime, G Navarro-Arribas, F Cuppens, N Boulahia Cuppens, ...",
+      "authors": "A Ait Wakrime, G Navarro-Arribas, F Cuppens, N Boulahia Cuppens, ...",
       "publication": "Springer, 2024",
       "year": 2024,
       "citations": 0,
@@ -636,7 +626,7 @@
     {
       "citation_id": "r0OoVlQAAAAJ:M3NEmzRMIkIC",
       "title": "Verification of Infinite Loops' Absence in Event-B Models.",
-      "authors": "A Jarrar, AA Wakrime, Y Balouki",
+      "authors": "A Jarrar, A Ait Wakrime, Y Balouki",
       "publication": "International Review on Modelling & Simulations 12 (3), 145, 2019",
       "year": 2019,
       "citations": 0,
