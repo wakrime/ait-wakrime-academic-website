@@ -2,7 +2,7 @@
   "source": "Google Scholar",
   "profile_url": "https://scholar.google.com/citations?user=r0OoVlQAAAAJ&hl=en&oi=ao",
   "scholar_id": "r0OoVlQAAAAJ",
-  "last_sync": "2026-12-12T16:58:41.523Z",
+  "last_sync": "2026-12-13T16:07:36.168Z",
   "profile": {
     "name": "Abderrahim AIT WAKRIME",
     "affiliation": "Computer Science Department, Faculty of Sciences, Mohammed V University in Rabat, Morocco",
@@ -35,10 +35,10 @@
       }
     ],
     "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=r0OoVlQAAAAJ&citpid=2",
-    "citations": 337,
+    "citations": 336,
     "hIndex": 11,
     "i10Index": 12,
-    "citationsSince": 337
+    "citationsSince": 336
   },
   "citations_per_year": [
     {
@@ -71,7 +71,7 @@
     },
     {
       "year": 2022,
-      "citations": 34
+      "citations": 33
     },
     {
       "year": 2023,
@@ -244,16 +244,6 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14846899632721713924"
     },
     {
-      "citation_id": "r0OoVlQAAAAJ:5nxA0vEk-isC",
-      "title": "Formalising the Requirements of an E-Voting Software Product Line Using Event-B",
-      "authors": "A Ait Wakrime, JP Gibson, JL Raffy",
-      "publication": "2018 IEEE 27th International Conference on Enabling Technologies …, 2018",
-      "year": 2018,
-      "citations": 8,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:5nxA0vEk-isC",
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16043499730614177110"
-    },
-    {
       "citation_id": "r0OoVlQAAAAJ:ufrVoPGSRksC",
       "title": "Satisfiability-Based Privacy-Aware Cloud Computing",
       "authors": "A Ait Wakrime",
@@ -282,6 +272,16 @@
       "citations": 7,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:_kc_bZDykSQC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5222271725112644736"
+    },
+    {
+      "citation_id": "r0OoVlQAAAAJ:5nxA0vEk-isC",
+      "title": "Formalising the Requirements of an E-Voting Software Product Line Using Event-B",
+      "authors": "A Ait Wakrime, JP Gibson, JL Raffy",
+      "publication": "2018 IEEE 27th International Conference on Enabling Technologies …, 2018",
+      "year": 2018,
+      "citations": 7,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:5nxA0vEk-isC",
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16043499730614177110"
     },
     {
       "citation_id": "r0OoVlQAAAAJ:ULOm3_A8WrAC",
