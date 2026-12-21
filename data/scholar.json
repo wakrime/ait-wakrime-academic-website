@@ -2,7 +2,7 @@
   "source": "Google Scholar",
   "profile_url": "https://scholar.google.com/citations?user=r0OoVlQAAAAJ&hl=en&oi=ao",
   "scholar_id": "r0OoVlQAAAAJ",
-  "last_sync": "2026-12-20T08:17:50.459Z",
+  "last_sync": "2026-12-21T09:03:14.506Z",
   "profile": {
     "name": "Abderrahim AIT WAKRIME",
     "affiliation": "Computer Science Department, Faculty of Sciences, Mohammed V University in Rabat, Morocco",
@@ -35,10 +35,10 @@
       }
     ],
     "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=r0OoVlQAAAAJ&citpid=2",
-    "citations": 338,
+    "citations": 340,
     "hIndex": 11,
     "i10Index": 12,
-    "citationsSince": 338
+    "citationsSince": 340
   },
   "citations_per_year": [
     {
@@ -87,7 +87,7 @@
     },
     {
       "year": 2026,
-      "citations": 37
+      "citations": 39
     }
   ],
   "public_access": null,
@@ -129,7 +129,7 @@
       "authors": "A Ait Wakrime, RB Ayed, S Collart-Dutilleul, Y Ledru, A Idani",
       "publication": "International Conference on Model and Data Engineering, 321-330, 2018",
       "year": 2018,
-      "citations": 21,
+      "citations": 22,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:hqOjcs7Dif8C",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15806732693329224146"
     },
@@ -364,6 +364,16 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13974781364769191899"
     },
     {
+      "citation_id": "r0OoVlQAAAAJ:dhFuZR0502QC",
+      "title": "A Formal model for configurable business process with optimal cloud resource allocation",
+      "authors": "A Ait Wakrime, S Boubaker, S Kallel, E Guermazi, W Gaaloul",
+      "publication": "Journal of Universal Computer Science 27 (7), 693-713, 2021",
+      "year": 2021,
+      "citations": 4,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:dhFuZR0502QC",
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13511564821015601157"
+    },
+    {
       "citation_id": "r0OoVlQAAAAJ:0EnyYjriUFMC",
       "title": "Petri Nets to Event-B: Handling Mathematical Sequences Through an ERTMS L3 Case",
       "authors": "Z Boudi, A Ait Wakrime, S Collart-Dutilleul, M Haloua",
@@ -372,16 +382,6 @@
       "citations": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:0EnyYjriUFMC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11696083102135759048"
-    },
-    {
-      "citation_id": "r0OoVlQAAAAJ:dhFuZR0502QC",
-      "title": "A Formal model for configurable business process with optimal cloud resource allocation",
-      "authors": "A Ait Wakrime, S Boubaker, S Kallel, E Guermazi, W Gaaloul",
-      "publication": "Journal of Universal Computer Science 27 (7), 693-713, 2021",
-      "year": 2021,
-      "citations": 3,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:dhFuZR0502QC",
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13511564821015601157"
     },
     {
       "citation_id": "r0OoVlQAAAAJ:_FxGoFyzp5QC",
@@ -542,6 +542,16 @@
       "citations": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:u-x6o8ySG0sC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4876775373504329103"
+    },
+    {
+      "citation_id": "r0OoVlQAAAAJ:hMod-77fHWUC",
+      "title": "A Safety-Critical Intelligent Business Process Framework for Autonomous Trains",
+      "authors": "N Mechouate, R Benaini, A Ait Wakrime, S Ouchani, SC Dutilleul",
+      "publication": "2026 13th International Conference on Wireless Networks and Mobile …, 2026",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:hMod-77fHWUC",
+      "cited_by_url": null
     },
     {
       "citation_id": "r0OoVlQAAAAJ:JV2RwH3_ST0C",
