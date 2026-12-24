@@ -2,7 +2,7 @@
   "source": "Google Scholar",
   "profile_url": "https://scholar.google.com/citations?user=r0OoVlQAAAAJ&hl=en&oi=ao",
   "scholar_id": "r0OoVlQAAAAJ",
-  "last_sync": "2026-12-23T08:52:12.307Z",
+  "last_sync": "2026-12-24T08:57:11.823Z",
   "profile": {
     "name": "Abderrahim AIT WAKRIME",
     "affiliation": "Computer Science Department, Faculty of Sciences, Mohammed V University in Rabat, Morocco",
@@ -35,10 +35,10 @@
       }
     ],
     "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=r0OoVlQAAAAJ&citpid=2",
-    "citations": 340,
+    "citations": 341,
     "hIndex": 11,
     "i10Index": 12,
-    "citationsSince": 340
+    "citationsSince": 341
   },
   "citations_per_year": [
     {
@@ -87,7 +87,7 @@
     },
     {
       "year": 2026,
-      "citations": 39
+      "citations": 40
     }
   ],
   "public_access": null,
@@ -139,7 +139,7 @@
       "authors": "Z Boudi, A Ait Wakrime, M Toub, M Haloua",
       "publication": "Formal Aspects of Computing 35 (1), 1-17, 2023",
       "year": 2023,
-      "citations": 20,
+      "citations": 21,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=r0OoVlQAAAAJ&pagesize=100&citation_for_view=r0OoVlQAAAAJ:IWHjjKOFINEC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11655248968052739539"
     },
